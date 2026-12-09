@@ -16,11 +16,6 @@
 - 📜 **Certifications:** Front-End Web & Back-End with AI — Asah Program (Dicoding Indonesia, 2026) · Web Programming Fundamentals (Dicoding Indonesia, 2025)
 - 🤝 **Open to:** Full-Stack Developer Internship opportunities and impactful software collaborations
 
-## 🚀 Featured Projects
-
-- 🌐 **CIVICSENSE** *(2025)* — Team-based software project nominated for the **24th Asia Pacific ICT Alliance (APICTA) Awards** in Kaohsiung, Taiwan.
-- 🤖 **ResponSIGAP / Fast-ISTN** *(2025)* — AI-powered citizen reporting intelligence platform designed to streamline report management, processing, and analysis through AI integration. **3rd Place — Developerday.id (IDFest 2025)**.
-
 ## 🛠️ Tech Stack
 
 **Languages:**
@@ -33,24 +28,8 @@
 
 **Databases, Architecture & AI:**
 
-![Oracle Database](https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge) ![Stored Procedures](https://img.shields.io/badge/Stored_Procedures-336791?style=for-the-badge) ![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge) ![Microservices](https://img.shields.io/badge/Microservices-4A5568?style=for-the-badge) ![AI & LLM Integration](https://img.shields.io/badge/AI_%26_LLM_Integration-6E40C9?style=for-the-badge)
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge) ![AI & LLM Integration](https://img.shields.io/badge/AI_%26_LLM_Integration-6E40C9?style=for-the-badge)
 
 **Tools & Engineering:**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge) ![SIT & Debugging](https://img.shields.io/badge/SIT_%26_Debugging-2D3748?style=for-the-badge)
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizal-shidiq) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rzl.nas247@gmail.com)
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Rizal Shidiq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RizalShidiq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=RizalShidiq&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RizalShidiq&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
