@@ -24,12 +24,6 @@ Depok, West Java, Indonesia
 
 ### Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,py,git,github,gitlab,postman,vscode&perline=12&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,py,git,github,gitlab,postman,vscode&perline=12&theme=light" />
-  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,py,git,github,gitlab,postman,vscode&perline=12&theme=dark" />
-</picture>
-
 | Category | Technologies & Practices |
 | :--- | :--- |
 | **Frontend** | HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS, Responsive Web Design |
